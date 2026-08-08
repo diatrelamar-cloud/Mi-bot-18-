@@ -3,10 +3,10 @@ from telegram import Bot, InlineKeyboardButton, InlineKeyboardMarkup, Update
 from telegram.ext import Application, CommandHandler, CallbackQueryHandler, ContextTypes
 
 # 1. PEGA AQUÍ EL TOKEN QUE TE DIO BOTFATHER
-TOKEN = 8350116486:AAGWEKPSwnXuBNH9aR4GLK4n3n1BN-p9MZM
+TOKEN = "8350116486:AAGWEKPSwnXuBNH9aR4GLK4n3n1BN-p9MZM"
 
 # 2. PEGA AQUÍ EL ENLACE O ID DE TU CANAL PRIVADO (EJ: https://t.me...)
-ENLACE_CANAL = https://t.me/+Dx2cEIwmbY1jY2Yx
+ENLACE_CANAL = "https://t.me/+Dx2cEIwmbY1jY2Yx"
 
 # Comando /start: Cuando el usuario entra al chat del bot
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
